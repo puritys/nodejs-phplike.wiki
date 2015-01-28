@@ -24,12 +24,12 @@ Be more easy to use curl.
 The name "request" is a more easier method to make a request. 
 
 <pre>
-var phplikeMod = require('phplike/module.js');
+var php = require('phplike/module.js');
 
 var url = "http://localhost:8080/";
 var param = {"q": "x"};
 var header = {"Cookie": "xxx"};
-var res = phplikeMod.request("GET", url, param, header);
+var res = php.request("GET", url, param, header);
 </pre>
 
 
