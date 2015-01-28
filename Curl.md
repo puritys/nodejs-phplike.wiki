@@ -1,3 +1,6 @@
+Curl in Node.js
+===============
+
 Phplike support the curl function of PHP, you can easily use curl to make a GET,POST request, also get the header and cookie in response.
 
 The following is a example to show how to use curl in Node.js .
@@ -15,5 +18,18 @@ var res = php.curl_exec(c);
 var responseHeader = php.getResponseHeader(); // Get header
 </pre>
 
+Be more easy to use curl. 
+-------------------------
+
+The name "request" is a more easier method to make a request. 
+
+<pre>
+var phplikeMod = require('phplike/module.js');
+
+var url = "http://localhost:8080/";
+var param = {"q": "x"};
+var header = {"Cookie": "xxx"};
+var res = phplikeMod.request("GET", url, param, header);
+</pre>
 
 
