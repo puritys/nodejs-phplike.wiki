@@ -35,6 +35,7 @@ var res = php.request("GET", url, param, header);
 How to upload files
 -------------------
 <pre>
+var php = require('phplike/module.js');
 var url = "http://localhost/file.php";
 var filePath = "/xxx/xxx/test.zip"
 var param = {"fileField": "@" + filePath+ ""};
@@ -42,4 +43,5 @@ var ch = php.curl_init();
 php.curl_setopt(ch, 'CURLOPT_URL', url);
 php.curl_setopt(ch, 'CURLOPT_POST',1);
 php.curl_setopt(ch, 'CURLOPT_POSTFIELDS', param);
+var response = php.curl_exec(c);
 </pre>
