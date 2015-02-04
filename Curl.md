@@ -56,6 +56,7 @@ var url = "http://localhost:8080/";
 var param = {"q": "x"};
 var header = {"Cookie": "xxx"};
 var file = {"fileName": "@/tmp/xx.png"};
-var res = php.request("GET", url, param, header, file);
+var option = {};
+var res = php.request("GET", url, param, header, option, file);
 </pre>
 
