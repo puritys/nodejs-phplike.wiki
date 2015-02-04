@@ -45,3 +45,17 @@ php.curl_setopt(ch, 'CURLOPT_POST',1);
 php.curl_setopt(ch, 'CURLOPT_POSTFIELDS', param);
 var response = php.curl_exec(c);
 </pre>
+
+
+Upload Example 2
+----------------
+<pre>
+var php = require('phplike/module.js');
+
+var url = "http://localhost:8080/";
+var param = {"q": "x"};
+var header = {"Cookie": "xxx"};
+var file = {"fileName": "@/tmp/xx.png"};
+var res = php.request("GET", url, param, header, file);
+</pre>
+
