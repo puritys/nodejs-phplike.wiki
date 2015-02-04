@@ -57,6 +57,6 @@ var param = {"q": "x"};
 var header = {"Cookie": "xxx"};
 var file = {"fileName": "@/tmp/xx.png"};
 var option = {};
-var res = php.request("GET", url, param, header, option, file);
+var res = php.request("POST", url, param, header, option, file);
 </pre>
 
