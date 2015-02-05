@@ -55,7 +55,7 @@ var php = require('phplike/module.js');
 var url = "http://localhost:8080/";
 var param = {"q": "x"};
 var header = {"Cookie": "xxx"};
-var file = {"fileName": "@/tmp/xx.png"};
+var file = {"fileName": "/tmp/xx.png"};
 var option = {};
 var res = php.request("POST", url, param, header, option, file);
 </pre>
