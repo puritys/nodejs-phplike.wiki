@@ -1,4 +1,4 @@
-If you have a file, it's name is "test.xml" and content is like the following,
+If you have a XML file, it's name is the "test.xml" and the content is like the following,
 
 <pre>
  &lt;root>
