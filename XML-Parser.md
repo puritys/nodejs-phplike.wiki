@@ -15,10 +15,11 @@ How to parse a XML Content.
 var php = require('phplike/module');
 var dom = new php.DOMDocument();
 var json = dom.load('test.xml');
-// or you could use:  json = dom.json;
+// or you could use:  json = dom.json; 
+// It will get the json format too.
 </pre>
 
-After parse the XML content, phplike will convert the xml to be a json format. This format will be the following,
+In the process of parsing the XML content, phplike will convert the xml to be a json format. This format will be like the following,
 <pre>
 {
   "name": "root",
@@ -39,7 +40,7 @@ After parse the XML content, phplike will convert the xml to be a json format. T
 </pre>
 
 
-Phplike also support method getElementsByTagName, you could find elements by tag name. The return value will be a array inlcude many DOMElement, it is like the php object http://php.net/manual/en/class.domelement.php.
+Phplike also support method getElementsByTagName, you could find any elements by the tag name, and the return value will be a array inlcude many DOMElement, it is like the php object http://php.net/manual/en/class.domelement.php.
 
 For example:
 <pre>
