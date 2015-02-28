@@ -4,7 +4,7 @@ If you have a file, it's name is "test.xml" and content is like the following,
  &lt;root>
    &lt;user>
     &lt;age>13&lt;/age>
-   &lt/user>
+   &lt;/user>
  &lt;/root>
 </pre>
 
