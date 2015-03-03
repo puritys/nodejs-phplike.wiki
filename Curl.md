@@ -61,8 +61,8 @@ var res = php.request("POST", url, param, header, option, file);
 </pre>
 
 
-Download file
---------------
+How to download binary file
+---------------------------
 <pre>
 var php = require('phplike/module.js');
 var url = 'http://xxx.xxxs.me/xxx.docs';
