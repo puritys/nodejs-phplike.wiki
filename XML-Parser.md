@@ -19,7 +19,7 @@ var json = dom.load('test.xml');
 // It will get the json format too.
 </pre>
 
-In the process of parsing the XML content, phplike will convert the xml to be a json format. This format will be like the following,
+In the process of parsing the XML content, phplike will convert the xml to be a json format. This format will be like the following:
 <pre>
 {
   "name": "root",
