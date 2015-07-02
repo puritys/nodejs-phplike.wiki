@@ -74,3 +74,17 @@ var res = php.request("GET", url, params, header, options);
 console.log(res); // You can see the output is a array buffer                                                                                                                            
 php.file_put_contents("/tmp/xxx.docs", res, 'binary');
 </pre>
+
+How to pass the ssl certification.
+----------------------------------
+<pre>
+var php = require('phplike/module.js');
+var url = 'http://xxx.xxxs.me/xxx.docs';
+var params = {}; 
+var header = {}; 
+var options = {"CURLOPT_SSL_VERIFYHOST": false, "CURLOPT_SSL_VERIFYPEER": false};
+    
+var res = php.request("GET", url, params, header, options);
+console.log(res); // You can see the output is a array buffer                                                                                                                            
+php.file_put_contents("/tmp/xxx.docs", res, 'binary');
+</pre>
