@@ -82,7 +82,7 @@ var php = require('phplike/module.js');
 var url = 'http://xxx.xxxs.me/xxx.docs';
 var params = {}; 
 var header = {}; 
-var options = {"CURLOPT_SSL_VERIFYHOST": false, "CURLOPT_SSL_VERIFYPEER": false};
+var options = {"CURLOPT_SSL_VERIFYHOST": 0, "CURLOPT_SSL_VERIFYPEER": 0};
     
 var res = php.request("GET", url, params, header, options);
 console.log(res);                                                                                                                          
