@@ -85,6 +85,5 @@ var header = {};
 var options = {"CURLOPT_SSL_VERIFYHOST": false, "CURLOPT_SSL_VERIFYPEER": false};
     
 var res = php.request("GET", url, params, header, options);
-console.log(res); // You can see the output is a array buffer                                                                                                                            
-php.file_put_contents("/tmp/xxx.docs", res, 'binary');
+console.log(res);                                                                                                                          
 </pre>
