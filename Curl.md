@@ -97,7 +97,7 @@ var url = 'https://xxx.xxxs.me/xxx.docs';
 var params = {}; 
 var header = {}; 
 var options = {"CURLOPT_SSL_VERIFYHOST": 0, "CURLOPT_SSL_VERIFYPEER": 0};
-option['CURLOPT_SSLVERSION'] = "CURL_SSLVERSION_TLSv1_2";
+options['CURLOPT_SSLVERSION'] = "CURL_SSLVERSION_TLSv1_2";
 var res = php.request("GET", url, params, header, options);
 console.log(res);                                                                                                                          
 </pre>
